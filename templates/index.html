@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌐 Universal Translator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🌐 Universal Translator</h1>
+        <p class="subtitle">Translate text between any languages using AI</p>
+        
+        <div class="translator-box">
+            <!-- Input Section -->
+            <div class="input-section">
+                <div class="language-selector">
+                    <label for="source-lang">From:</label>
+                    <select id="source-lang">
+                        <option value="English" selected>English</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Spanish">Spanish</option>
+                        <option value="French">French</option>
+                        <option value="German">German</option>
+                        <option value="Japanese">Japanese</option>
+                        <option value="Chinese">Chinese</option>
+                        <option value="Arabic">Arabic</option>
+                        <option value="Russian">Russian</option>
+                        <option value="Portuguese">Portuguese</option>
+                        <option value="Italian">Italian</option>
+                        <option value="Korean">Korean</option>
+                        <option value="Dutch">Dutch</option>
+                        <option value="Turkish">Turkish</option>
+                        <option value="Swedish">Swedish</option>
+                        <option value="Polish">Polish</option>
+                    </select>
+                </div>
+                
+                <textarea 
+                    id="input-text" 
+                    placeholder="Type or paste your text here..."
+                    rows="8"
+                ></textarea>
+            </div>
+            
+            <!-- Output Section -->
+            <div class="output-section">
+                <div class="language-selector">
+                    <label for="target-lang">To:</label>
+                    <select id="target-lang">
+                        <option value="English">English</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Spanish" selected>Spanish</option>
+                        <option value="French">French</option>
+                        <option value="German">German</option>
+                        <option value="Japanese">Japanese</option>
+                        <option value="Chinese">Chinese</option>
+                        <option value="Arabic">Arabic</option>
+                        <option value="Russian">Russian</option>
+                        <option value="Portuguese">Portuguese</option>
+                        <option value="Italian">Italian</option>
+                        <option value="Korean">Korean</option>
+                        <option value="Dutch">Dutch</option>
+                        <option value="Turkish">Turkish</option>
+                        <option value="Swedish">Swedish</option>
+                        <option value="Polish">Polish</option>
+                    </select>
+                </div>
+                
+                <textarea 
+                    id="output-text" 
+                    placeholder="Translation will appear here..."
+                    rows="8"
+                    readonly
+                ></textarea>
+            </div>
+        </div>
+        
+        <!-- Translate Button -->
+        <button id="translate-btn" class="translate-btn">
+            <span id="btn-text">✨ Translate</span>
+            <span id="btn-loader" class="loader" style="display: none;"></span>
+        </button>
+        
+        <!-- Error Message -->
+        <div id="error-message" class="error-message" style="display: none;"></div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
